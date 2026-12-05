@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Padaria Tókio — Padaria em Limeira</title>
+<meta name="description" content="Padaria Tókio: Padaria. Parque Residencial Abilio Pedro, Limeira. nota 4,5 no Google. endereço, horários, fotos e contato">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%23f8efdf'%2F%3E%3Ctext%20x%3D'32'%20y%3D'41'%20font-family%3D'Georgia%2C%20serif'%20font-size%3D'26'%20font-weight%3D'700'%20fill%3D'%232b211b'%20text-anchor%3D'middle'%3EPT%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f8efdf;--cream-2:#f2e5cf;--coffee:#3a2a21;--coffee-2:#2a1d17;--caramel:#b8743d;--caramel-2:#9c5c2b;--butter:#eac36c;--sage:#657052;--ink:#35271f;--muted:#74675b;--line:rgba(58,42,33,.18);--serif:"Young Serif",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+.wrap{width:min(1140px,calc(100% - 80px));margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--coffee);color:var(--cream);padding:12px 18px;z-index:99}
+.skip:focus{left:20px;top:20px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:10px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--caramel)}
+.eyebrow::before{content:"";width:20px;height:1px;background:var(--caramel)}
+.site-header{background:var(--cream);border-bottom:1px solid var(--line)}
+.header-inner{min-height:82px;display:flex;align-items:center;gap:30px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;min-width:0}
+.brand-mark{width:34px;height:34px;border-radius:50%;background:var(--coffee);color:var(--butter);display:grid;place-items:center;font-family:var(--serif);font-size:16px;flex:none}
+.brand strong{display:block;font-family:var(--serif);font-size:25px;font-weight:400;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand small{display:block;font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+nav{display:flex;gap:25px}
+nav a{font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--muted);text-decoration:none;padding:7px 0;border-bottom:1px solid transparent}
+nav a:hover{color:var(--ink);border-color:var(--caramel)}
+.header-cta{background:var(--caramel);color:var(--cream);text-decoration:none;padding:11px 17px;font-size:10px;font-weight:600;letter-spacing:.06em;border-radius:999px;transition:background .2s}
+.header-cta:hover{background:var(--coffee)}
+.hero{padding:64px 0 0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-130px;top:30px;width:420px;height:420px;border-radius:50%;background:rgba(234,195,108,.24);pointer-events:none}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.02fr .98fr;gap:54px;align-items:center}
+.hero h1{font-family:var(--serif);font-size:clamp(58px,7.2vw,94px);font-weight:400;line-height:.95;letter-spacing:-.035em;margin:16px 0 13px;max-width:10ch}
+.hero h1.long{font-size:clamp(47px,5.8vw,76px)}
+.hero-headline{font-family:var(--serif);font-size:clamp(20px,2.3vw,27px);font-weight:400;line-height:1.3;color:var(--caramel-2);max-width:28ch;margin-bottom:11px}
+.hero-intro{font-size:14px;line-height:1.8;color:var(--muted);max-width:47ch}
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:17px;margin-top:23px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--coffee);color:var(--cream);text-decoration:none;padding:13px 21px;font-size:10px;font-weight:600;letter-spacing:.08em;border:1px solid var(--coffee);border-radius:999px;transition:background .2s,border-color .2s}
+.btn:hover{background:var(--caramel);border-color:var(--caramel)}
+.link-quiet{font-size:11.5px;color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(58,42,33,.4);padding-bottom:3px}
+.proof{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:21px;font-size:11px;color:var(--muted)}
+.proof .stars{color:var(--caramel);font-size:10px;letter-spacing:.12em}
+.proof strong{color:var(--ink)}
+.hero-visual{position:relative;width:100%;max-width:500px;aspect-ratio:1;margin-left:auto}
+.ring{position:absolute;inset:-13px;border:1px dashed rgba(184,116,61,.55);border-radius:50%;pointer-events:none}
+.hero-photo-wrap{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:var(--sage);border:9px solid var(--cream);box-shadow:0 24px 60px rgba(58,42,33,.16)}
+.hero-photo-wrap .hero-photo,.hero-photo-wrap .hero-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-photo-wrap .hero-photo{filter:saturate(.8) contrast(1.02);object-position:center}
+.hero-photo-wrap .hero-fallback{display:grid;place-items:center;background:linear-gradient(150deg,var(--sage),var(--coffee));color:rgba(248,239,223,.45);font-family:var(--serif);font-size:100px}
+.stamp{position:absolute;z-index:2;left:-22px;bottom:18px;width:132px;height:132px;border-radius:50%;background:var(--butter);color:var(--coffee);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-8deg);box-shadow:0 10px 24px rgba(58,42,33,.15)}
+.stamp span{font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--caramel-2)}
+.stamp strong{font-family:var(--serif);font-size:15px;font-weight:400;line-height:1.1;margin:4px 0;max-width:90px}
+.stamp small{font-size:8px;letter-spacing:.1em;text-transform:uppercase}
+.strip{background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:44px}
+.strip-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.strip-grid div{padding:14px 25px;border-right:1px solid var(--line);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.strip-grid div:first-child{padding-left:0}
+.strip-grid div:last-child{border-right:0;padding-right:0}
+.strip-grid span{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--caramel-2);font-weight:600}
+.strip-grid p{font-size:12px;color:var(--muted)}
+.strip-grid strong{color:var(--ink);font-weight:600}
+.section{padding:88px 0}
+.welcome-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:74px;align-items:start}
+.welcome h2{font-family:var(--serif);font-size:clamp(38px,4.5vw,58px);font-weight:400;line-height:1.03;letter-spacing:-.02em;margin:12px 0 0;max-width:13ch}
+.welcome h2 em{font-style:italic;color:var(--caramel)}
+.welcome-body p{font-size:14px;line-height:1.85;color:var(--muted);max-width:49ch}
+.welcome-body p+p{margin-top:13px}
+.chips{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.chips li{border:1px solid rgba(58,42,33,.24);padding:6px 10px;font-size:9.5px;border-radius:999px;color:var(--sage)}
+.menu{background:var(--coffee);color:var(--cream);padding:82px 0;position:relative;overflow:hidden}
+.menu::after{content:"";position:absolute;right:-100px;bottom:-160px;width:420px;height:420px;border:1px solid rgba(234,195,108,.16);border-radius:50%;pointer-events:none}
+.menu-grid{position:relative;z-index:1;display:grid;grid-template-columns:.72fr 1.28fr;gap:70px;align-items:start}
+.menu .eyebrow{color:var(--butter)}
+.menu .eyebrow::before{background:var(--butter)}
+.menu-head h2{font-family:var(--serif);font-size:clamp(38px,4.6vw,58px);font-weight:400;line-height:1.02;margin-top:12px;max-width:10ch}
+.menu-head p{font-size:12.5px;line-height:1.75;color:rgba(248,239,223,.55);max-width:31ch;margin-top:14px}
+.menu-list{display:grid;grid-template-columns:1fr 1fr;gap:0 42px;border-top:1px solid rgba(248,239,223,.25)}
+.service{padding:15px 0 16px;border-bottom:1px solid rgba(248,239,223,.16)}
+.service-name{font-family:var(--serif);font-size:22px;font-weight:400;line-height:1.2;color:var(--cream);margin-bottom:3px;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.service-name::after{content:"";flex:1;border-bottom:1px dotted rgba(234,195,108,.4);margin-left:12px;transform:translateY(-5px)}
+.service-desc{font-size:12px;line-height:1.65;color:rgba(248,239,223,.55);max-width:32ch}
+.service:last-child{grid-column:1/-1}
+.menu-foot{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:28px;padding-top:18px;border-top:1px solid rgba(248,239,223,.25)}
+.menu-foot p{font-size:11.5px;line-height:1.6;color:rgba(248,239,223,.55);max-width:42ch}
+.menu-foot .btn{background:var(--butter);color:var(--coffee);border-color:var(--butter);flex:none}
+.menu-foot .btn:hover{background:var(--cream);border-color:var(--cream)}
+.about{background:var(--butter);padding:76px 0}
+.about-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:72px;align-items:start}
+.about .eyebrow{color:var(--coffee)}
+.about .eyebrow::before{background:var(--coffee)}
+.about h2{font-family:var(--serif);font-size:clamp(38px,4.5vw,58px);font-weight:400;line-height:1.02;letter-spacing:-.02em;margin:12px 0 0;max-width:12ch;color:var(--coffee-2)}
+.about-body p{font-size:14px;line-height:1.82;color:rgba(58,42,33,.8);max-width:48ch}
+.about-body p+p{margin-top:13px}
+.reviews{padding:86px 0}
+.reviews-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:27px}
+.reviews-head h2{font-family:var(--serif);font-size:clamp(36px,4.3vw,54px);font-weight:400;line-height:1.03;letter-spacing:-.02em;margin-top:11px;max-width:12ch}
+.reviews-note{font-size:11px;line-height:1.6;color:var(--muted);max-width:24ch;text-align:right}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.review{margin:0;background:var(--cream-2);border:1px dashed rgba(58,42,33,.28);border-radius:7px;padding:21px 21px 19px;transform:rotate(-.5deg)}
+.review:nth-child(2){transform:rotate(.4deg);background:var(--cream)}
+.review:nth-child(3){transform:rotate(-.25deg)}
+.review-stars{color:var(--caramel);font-size:10px;letter-spacing:.12em}
+.review-text{margin:10px 0 15px}
+.review-text p{font-size:14px;line-height:1.65;color:#47372c}
+.review-by{display:flex;align-items:center;gap:8px;font-size:10px;border-top:1px solid rgba(58,42,33,.15);padding-top:11px}
+.review-avatar{width:27px;height:27px;border-radius:50%;background:var(--coffee);color:var(--butter);display:grid;place-items:center;font-family:var(--serif);font-size:11px;flex:none}
+.review-by strong{display:block;font-weight:600;font-size:10px}
+.review-by small{display:block;color:var(--muted);font-size:9.5px}
+.visit{padding:0 0 88px}
+.visit-panel{display:grid;grid-template-columns:.92fr 1.08fr;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.visit-col{padding:33px 35px;background:var(--butter)}
+.visit-col:last-child{background:var(--cream);border-left:1px solid var(--line)}
+.visit h2{font-family:var(--serif);font-size:32px;font-weight:400;line-height:1.1;margin:10px 0 14px;color:var(--coffee-2)}
+.hours-table{width:100%;border-collapse:collapse;font-size:12.5px}
+.hours-table th,.hours-table td{padding:8px 0;border-bottom:1px solid rgba(58,42,33,.2);text-align:left;font-weight:400;color:rgba(58,42,33,.8)}
+.hours-table td{text-align:right;color:rgba(58,42,33,.65)}
+.hours-table tr.is-today th,.hours-table tr.is-today td{color:var(--coffee);font-weight:600}
+.today-tag{display:inline-block;margin-left:5px;color:var(--caramel-2);font-size:8px;letter-spacing:.1em;text-transform:uppercase;vertical-align:1px}
+.address-line{font-family:var(--serif);font-size:24px;font-weight:400;line-height:1.3;margin:0 0 10px;max-width:24ch}
+.visit-col:last-child p{font-size:12.5px;line-height:1.7;color:var(--muted);max-width:35ch}
+.visit-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.btn-ghost{display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(58,42,33,.35);color:var(--ink);text-decoration:none;padding:10px 14px;font-size:9px;font-weight:600;letter-spacing:.08em;border-radius:999px;transition:background .2s,color .2s}
+.btn-ghost:hover{background:var(--coffee);color:var(--cream)}
+.faq{padding:0 0 86px}
+.faq-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:68px;align-items:start}
+.faq h2{font-family:var(--serif);font-size:clamp(34px,4vw,50px);font-weight:400;line-height:1.04;letter-spacing:-.02em;margin-top:10px;max-width:10ch}
+.faq-list{border-top:1px solid rgba(58,42,33,.35)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:17px 0;font-size:13px;font-weight:600}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-mark{width:11px;height:11px;position:relative;flex:none}
+.faq-mark::before,.faq-mark::after{content:"";position:absolute;background:var(--caramel);left:0;top:5px;width:11px;height:1px}
+.faq-mark::after{transform:rotate(90deg);transition:transform .2s}
+.faq-item[open] .faq-mark::after{transform:rotate(0)}
+.faq-item p{font-size:12.5px;line-height:1.75;color:var(--muted);padding:0 26px 19px 0;max-width:60ch}
+.cta{background:var(--caramel);color:var(--cream);padding:64px 0}
+.cta-grid{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.cta h2{font-family:var(--serif);font-size:clamp(40px,5vw,68px);font-weight:400;line-height:1;letter-spacing:-.025em;max-width:14ch}
+.cta p{margin-top:11px;font-size:12.5px;line-height:1.65;color:rgba(248,239,223,.8);max-width:38ch}
+.cta .btn{background:var(--coffee);border-color:var(--coffee);color:var(--cream);flex:none}
+.cta .btn:hover{background:var(--cream);border-color:var(--cream);color:var(--coffee)}
+footer{background:var(--coffee);color:rgba(248,239,223,.45);padding:26px 0;font-size:10.5px}
+.footer-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.footer-grid strong{display:block;font-family:var(--serif);font-size:15px;font-weight:400;color:var(--cream);margin-bottom:3px}
+@media(max-width:980px){
+.wrap{width:calc(100% - 48px)}
+.header-inner{min-height:74px;gap:18px}
+nav{display:none}
+.hero{padding-top:46px}
+.hero-grid{grid-template-columns:1fr;gap:42px}
+.hero-visual{max-width:430px;margin:0 auto}
+.stamp{left:-6px;bottom:6px;width:118px;height:118px}
+.strip-grid{grid-template-columns:1fr}
+.strip-grid div{padding:11px 0;border-right:0;border-bottom:1px solid var(--line)}
+.strip-grid div:last-child{border-bottom:0}
+.welcome-grid,.faq-grid{grid-template-columns:1fr;gap:30px}
+.menu-grid,.about-grid{grid-template-columns:1fr;gap:28px}
+.menu-list{grid-template-columns:1fr}
+.service:last-child{grid-column:auto}
+.menu-foot{display:block}
+.menu-foot .btn{margin-top:16px}
+.reviews-head{display:block}
+.reviews-note{text-align:left;margin-top:10px}
+.review-grid{grid-template-columns:1fr;gap:14px}
+.visit-panel{grid-template-columns:1fr}
+.visit-col:last-child{border-left:0;border-top:1px solid var(--line)}
+.cta-grid{display:block}
+.cta .btn{margin-top:24px}
+}
+@media(max-width:640px){
+.wrap{width:calc(100% - 32px)}
+.hero h1{font-size:47px}
+.hero h1.long{font-size:39px}
+.hero-headline{font-size:19px}
+.hero-visual{max-width:330px}
+.stamp{width:104px;height:104px;left:-2px;bottom:-2px}
+.stamp strong{font-size:13px;max-width:76px}
+.header-inner{gap:10px}
+.brand{gap:8px}
+.brand strong{font-size:18px}
+.brand small{font-size:7.5px}
+.header-cta{padding:8px 10px;font-size:8px;letter-spacing:.04em}
+.section,.menu,.reviews,.faq{padding:60px 0}
+.about,.cta{padding:52px 0}
+.visit{padding-bottom:60px}
+.visit-col{padding:24px 20px}
+.footer-grid{display:block}
+.footer-grid>div+div{margin-top:13px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+<style id="gm-extra-style">
+
+.gmx{--g-bg:#f8efdf;--g-ink:#2b211b;--g-muted:#6c6153;--g-line:rgba(30,30,25,.16);--g-card:#fff;--g-muted:color-mix(in srgb, #2b211b 62%, #f8efdf);--g-line:color-mix(in srgb, #2b211b 16%, #f8efdf);--g-card:color-mix(in srgb, #f8efdf 92%, #2b211b);background:var(--g-bg);color:var(--g-ink);padding:clamp(64px,8vw,106px) 0;border-top:1px solid var(--g-line);font-family:var(--sans,var(--body,Arial,sans-serif));line-height:1.6}
+.gmx+.gmx{padding-top:clamp(42px,5vw,70px)}
+.gmx-wrap{width:min(1180px,calc(100% - 80px));margin:0 auto;min-width:0}
+.gmx-head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px 64px;align-items:end;margin-bottom:34px}
+.gmx-kicker{grid-column:1/-1;margin:0;color:var(--g-muted);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.gmx-head h2{margin:0;font-family:var(--serif,var(--display,Georgia,serif));font-size:clamp(32px,4.2vw,58px);line-height:1.02;letter-spacing:-.035em;font-weight:500;max-width:16ch}
+.gmx-head>p:last-child{margin:0;color:var(--g-muted);font-size:14px;line-height:1.7;max-width:48ch;justify-self:end}
+.gmx-gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.gmx-shot{margin:0;min-width:0;background:var(--g-card);border:1px solid var(--g-line);box-shadow:0 12px 30px rgba(20,18,14,.05);overflow:hidden}
+.gmx-shot:only-child{max-width:780px}
+.gmx-shot a{display:block;background:color-mix(in srgb,var(--g-ink) 6%,var(--g-bg));overflow:hidden}
+.gmx-shot img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.gmx-shot a:hover img{transform:scale(1.035)}
+.gmx-shot figcaption{padding:11px 13px 12px;font-size:11px;line-height:1.45;color:var(--g-muted);border-top:1px solid var(--g-line)}
+.gmx-source{margin:20px 0 0;font-size:10px;line-height:1.6;color:var(--g-muted);letter-spacing:.01em}
+.gmx-data-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.gmx-card{background:var(--g-card);border:1px solid var(--g-line);padding:22px 22px 24px;min-width:0}
+.gmx-card-wide{grid-column:1/-1}
+.gmx-card h3{margin:0 0 16px;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--g-muted);font-family:inherit}
+.gmx-card h4{margin:16px 0 8px;font-size:12px;letter-spacing:.02em;font-weight:700}
+.gmx-card h4:first-child{margin-top:0}
+.gmx-copy{margin:0;font-size:14px;line-height:1.75;color:color-mix(in srgb,var(--g-ink) 84%,var(--g-bg));white-space:pre-line}.gmx-card-wide .gmx-copy{max-width:78ch}
+.gmx-tags{display:flex;flex-wrap:wrap;gap:7px;list-style:none;padding:0;margin:0}
+.gmx-tags li{font-size:11px;line-height:1.35;padding:7px 10px;border:1px solid var(--g-line);border-radius:999px;color:var(--g-ink);background:color-mix(in srgb,var(--g-bg) 85%,var(--g-ink))}
+.gmx-rows{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.gmx-rows li{display:flex;justify-content:space-between;gap:18px;align-items:baseline;font-size:13px;border-bottom:1px solid var(--g-line);padding-bottom:9px}
+.gmx-rows li:last-child{border-bottom:0;padding-bottom:0}
+.gmx-rows li>span{color:var(--g-muted);min-width:74px}
+.gmx-rows a,.gmx-link{color:var(--g-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;font-weight:600;overflow-wrap:anywhere}
+.gmx-actions{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:12px}
+.gmx-hours{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px}
+.gmx-hours li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--g-line);font-size:12px}
+.gmx-hours li span{color:var(--g-muted)}
+.gmx-hours li strong{font-weight:600;text-align:right}
+.gmx-hours .is-today{color:var(--g-ink)}
+.gmx-hours .is-today span{color:var(--g-ink);font-weight:700}
+.gmx-hours .is-closed strong{font-weight:400;color:var(--g-muted)}
+.gmx-rating{display:flex;gap:22px;align-items:baseline;flex-wrap:wrap;margin-bottom:15px}
+.gmx-rating>div{display:flex;flex-direction:column;gap:2px}
+.gmx-rating strong{font-family:var(--serif,var(--display,Georgia,serif));font-size:44px;line-height:1;font-weight:500}
+.gmx-stars{color:var(--g-ink);font-size:11px;letter-spacing:.1em}
+.gmx-rating p{margin:0;color:var(--g-muted);font-size:12px}
+.gmx-bars{list-style:none;margin:0;padding:0;display:grid;gap:7px;max-width:560px}
+.gmx-bars li{display:grid;grid-template-columns:72px minmax(0,1fr) 30px;gap:10px;align-items:center;font-size:11px;color:var(--g-muted)}
+.gmx-bar-track{height:5px;background:color-mix(in srgb,var(--g-ink) 10%,var(--g-bg));border-radius:999px;overflow:hidden;display:block}
+.gmx-bar-fill{display:block;height:100%;background:var(--g-ink);border-radius:999px}
+.gmx-bar-count{text-align:right;font-variant-numeric:tabular-nums}
+.gmx-about-group+.gmx-about-group{margin-top:16px;border-top:1px solid var(--g-line);padding-top:14px}
+.gmx-price{font-family:var(--serif,var(--display,Georgia,serif));font-size:30px;line-height:1;margin:0 0 8px}
+.gmx-note{font-size:11px;color:var(--g-muted);margin:0}
+.gmx-fold,.gmx-technical{margin-top:14px;border-top:1px solid var(--g-line);padding-top:14px}
+.gmx-fold summary,.gmx-technical summary{cursor:pointer;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--g-muted);list-style-position:outside}
+.gmx-fold[open] summary,.gmx-technical[open] summary{margin-bottom:14px}
+.gmx-popular{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.gmx-popular-day h4{margin:0 0 7px;font-size:11px;color:var(--g-muted);text-transform:uppercase;letter-spacing:.08em}
+.gmx-popular-day ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.gmx-popular-day li{display:grid;grid-template-columns:32px minmax(0,1fr) 34px;gap:7px;align-items:center;font-size:11px;color:var(--g-muted)}
+.gmx-popular-day b{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.gmx-technical dl{display:grid;grid-template-columns:minmax(110px,180px) minmax(0,1fr);gap:8px 20px;margin:0;font-size:11px}
+.gmx-technical dt{color:var(--g-muted)}
+.gmx-technical dd{margin:0;overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px}
+.gmx-technical dd a{overflow-wrap:anywhere}
+.review-text p{white-space:pre-line}
+@media (max-width:860px){.gmx-head{grid-template-columns:1fr;gap:12px}.gmx-head>p:last-child{justify-self:start}.gmx-wrap{width:min(1180px,calc(100% - 48px))}.gmx-hours{grid-template-columns:1fr}}
+@media (max-width:600px){.gmx{padding:54px 0}.gmx-wrap{width:calc(100% - 32px)}.gmx-gallery-grid{grid-template-columns:1fr}.gmx-shot:only-child{max-width:none}.gmx-card{padding:18px}.gmx-data-grid{grid-template-columns:1fr}.gmx-card-wide{grid-column:auto}.gmx-popular{grid-template-columns:1fr}.gmx-rating strong{font-size:38px}.gmx-hours li{font-size:11px}.gmx-technical dl{grid-template-columns:1fr;gap:2px}.gmx-technical dd{margin-bottom:7px}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">PT</span><span><strong>Padaria Tókio</strong><small>Padaria · Parque Residencial Abilio Pedro, Limeira</small></span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#casa">A casa</a>
+      <a href="#menu">Na vitrine</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#visita">Contato</a>
+    </nav>
+    <a class="header-cta" href="https://wa.me/5519987412972" target="_blank" rel="noopener">Falar com a casa</a>
+  </div>
+</header>
+<main id="conteudo">
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Padaria · Limeira</p>
+      <h1 class="">Padaria Tókio</h1>
+      <p class="hero-headline">Pão, café e uma boa conversa.</p>
+      <p class="hero-intro">Padaria Tókio é uma casa de café e padaria em Parque Residencial Abilio Pedro, Limeira, com forno ligado, balcão cheio e mesa para quem quer ficar.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://wa.me/5519987412972" target="_blank" rel="noopener">Falar com a casa</a>
+        <a class="link-quiet" href="#menu">Ver o que tem no balcão</a>
+      </div>
+      <p class="proof"><span class="stars" aria-hidden="true">★★★★★</span> <strong>4,5</strong> no Google <span aria-hidden="true">·</span> 375 avaliações</p>
+    </div>
+    <div class="hero-visual">
+      <span class="ring" aria-hidden="true"></span>
+      <div class="hero-photo-wrap"><img class="hero-photo" src="assets/foto-1.jpg" alt="Padaria Tókio — Padaria em Limeira" loading="eager" decoding="async"></div>
+      <div class="stamp"><span>Feito na casa</span><strong>Limeira</strong><small>Café &amp; pão</small></div>
+    </div>
+  </div>
+</section>
+<div class="strip">
+  <div class="wrap strip-grid">
+    <div><span>Hoje</span><p><strong>04:50–20:30</strong></p></div>
+    <div><span>Onde</span><p>Parque Residencial Abilio Pedro, Limeira</p></div>
+    <div><span>No Google</span><p><strong>4,5</strong> · 375 avaliações</p></div>
+  </div>
+</div>
+<section class="section welcome" id="casa">
+  <div class="wrap welcome-grid">
+    <div><p class="eyebrow">A casa</p><h2>Um lugar para sentar e <em>ficar.</em></h2></div>
+    <div class="welcome-body">
+      <p>O balcão é o coração da casa: café passado, pão saindo e uma vitrine que muda ao longo do dia. Tem mesa para quem quer conversar e opção para quem está de passagem.</p>
+      <p>A casa atende em Parque Residencial Abilio Pedro, Limeira e recebe encomendas para datas especiais. É só chamar no WhatsApp e combinar com antecedência.</p>
+      <ul class="chips"><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li></ul>
+    </div>
+  </div>
+</section>
+<section class="menu" id="menu">
+  <div class="wrap menu-grid">
+    <div class="menu-head"><p class="eyebrow">Na vitrine</p><h2>O que tem no balcão.</h2><p>Cafés, pães, doces e salgados preparados ao longo do dia. A vitrine muda conforme a fornada.</p></div>
+    <div>
+      <div class="menu-list"><article class="service"><h3 class="service-name">Cafés</h3><p class="service-desc">Espresso, coado e bebidas com leite, preparados na hora.</p></article><article class="service"><h3 class="service-name">Pães</h3><p class="service-desc">Pães frescos, assados ao longo do dia.</p></article><article class="service"><h3 class="service-name">Doces</h3><p class="service-desc">Bolos, tortas e doces para acompanhar o café.</p></article><article class="service"><h3 class="service-name">Salgados</h3><p class="service-desc">Opções para o lanche da tarde e para levar.</p></article><article class="service"><h3 class="service-name">Encomendas</h3><p class="service-desc">Bolos e salgados para datas especiais, combinados com antecedência.</p></article></div>
+      <div class="menu-foot"><p>Encomendas de bolos e salgados são combinadas com antecedência pelo WhatsApp.</p><a class="btn" href="https://wa.me/5519987412972" target="_blank" rel="noopener">Encomendar</a></div>
+    </div>
+  </div>
+</section>
+<section class="about" id="sobre">
+  <div class="wrap about-grid">
+    <div><p class="eyebrow">Do balcão</p><h2>Café honesto, pão quentinho.</h2></div>
+    <div class="about-body">
+      <p>O balcão organiza o dia: o café sai, o pão chega e a conversa continua. Quem entra encontra um lugar simples, com produto fresco e atendimento próximo.</p>
+      <p>A casa funciona como um ponto de encontro do bairro. Se você não sabe o que pedir, a equipe ajuda a escolher — e a mesa é sua pelo tempo que quiser.</p>
+    </div>
+  </div>
+</section>
+<section class="reviews" id="avaliacoes">
+  <div class="wrap">
+    <div class="reviews-head">
+      <div><p class="eyebrow">Quem já passou por aqui</p><h2>Recados deixados na mesa.</h2></div>
+      <p class="reviews-note">Avaliações públicas de clientes no Google. Cada uma é de quem sentou à mesa.</p>
+    </div>
+    <div class="review-grid"><figure class="review"><div class="review-stars" aria-label="5 de 5">★★★★★</div><blockquote class="review-text"><p>&ldquo;Muito bem , comidas fariadas salgado doce e muito mais&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">EG</span><span><strong>Eliana Godoy</strong><small>5 meses atrás</small></span></figcaption></figure><figure class="review"><div class="review-stars" aria-label="5 de 5">★★★★★</div><blockquote class="review-text"><p>&ldquo;Gosto muito de comprar os pães de queijo miniatura pois rendem e não são caros. Geralmente o atendimento é rápido. Gosto também de consumir os salgados deste local, bem servidos e recheados. Amo comprar as bolachas de nata. As atendentes são sempre atenciosas.&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">LF</span><span><strong>luan felipe</strong><small>3 anos atrás</small></span></figcaption></figure><figure class="review"><div class="review-stars" aria-label="5 de 5">★★★★★</div><blockquote class="review-text"><p>&ldquo;eu gostei muito vende muita coisa eu coloquei assidentalment que não vende trufa na padaria Tokio mais agora sei que vende desculpa eu não sabia!!!! mais voltando a avaliação eu amei vende brigadeiro vende brigadeiro de copinho vende salgadinho, pão de frios trufa que eu agora sei que vende dei 5 estrelas mais queria colocar 10 eu coloquei 5 estrelas porque é o máximo foi essa mais uma avaliação minha!!!!!&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">LM</span><span><strong>Leonardo Marcelino. v.s.</strong><small>Editado 3 anos atrás</small></span></figcaption></figure><figure class="review"><div class="review-stars" aria-label="3 de 5">★★★☆☆</div><blockquote class="review-text"><p>&ldquo;Gosto muito dos produtos porém pecam em quase sempre não ter sonhos e bola de rum. Da última vez a moça colocou na embalagem um sonho sem recheio. As atendentes quase sempre não são atenciosas e atendem com má vontade. Pena,pq é uma padaria muito boa. Daqui da serra é a melhor. Poderiam melhorar.&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">DM</span><span><strong>David Meneghelli</strong><small>5 anos atrás</small></span></figcaption></figure><figure class="review"><div class="review-stars" aria-label="1 de 5">★☆☆☆☆</div><blockquote class="review-text"><p>&ldquo;Arrumar horário no Google, cheguei na padaria às 20:38 abaixaram a porta e não deixaram entrar.&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">BM</span><span><strong>Bruna Martins Tezzi Nunes</strong><small>11 meses atrás</small></span></figcaption></figure></div>
+  </div>
+</section>
+<section class="visit" id="visita">
+  <div class="wrap visit-panel">
+    <div class="visit-col">
+      <p class="eyebrow">Funcionamento</p>
+      <h2>Horários da semana.</h2>
+      <table class="hours-table"><tbody><tr class=""><th scope="row">Segunda-feira</th><td>04:50–20:30</td></tr><tr class=""><th scope="row">Terça-feira</th><td>04:50–20:30</td></tr><tr class=""><th scope="row">Quarta-feira</th><td>04:50–20:30</td></tr><tr class=""><th scope="row">Quinta-feira</th><td>04:50–20:30</td></tr><tr class=""><th scope="row">Sexta-feira</th><td>04:50–20:30</td></tr><tr class="is-today"><th scope="row">Sábado <span class="today-tag">hoje</span></th><td>04:50–20:30</td></tr><tr class=""><th scope="row">Domingo</th><td>04:50–20:30</td></tr></tbody></table>
+    </div>
+    <div class="visit-col">
+      <p class="eyebrow">Onde fica</p>
+      <h2>Passe na casa.</h2>
+      <p class="address-line">Av. Jaime Cheque, 483, Parque Residencial Abilio Pedro, Limeira - São Paulo, 13483-140</p>
+      <p>Estamos em Parque Residencial Abilio Pedro, Limeira. Chame no WhatsApp para encomendas ou para confirmar o movimento antes de vir.</p>
+      <div class="visit-actions">
+        <a class="btn" href="https://wa.me/5519987412972" target="_blank" rel="noopener">Falar com a casa</a>
+        <a class="btn-ghost" href="https://www.google.com/maps/place/Padaria+T%C3%B3kio/data=!4m7!3m6!1s0x94c62aa90d19272b:0xb71a2478f8eaeefc!8m2!3d-22.565008!4d-47.4519799!16s%2Fg%2F1pty2dmtj!19sChIJKycZDakqxpQR_O7q-HgkGrc?authuser=0&amp;hl=pt-BR&amp;g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&amp;rclk=1" target="_blank" rel="noopener">Abrir no mapa</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="faq">
+  <div class="wrap faq-grid">
+    <div><p class="eyebrow">Antes de passar</p><h2>Dúvidas frequentes.</h2></div>
+    <div class="faq-list"><details class="faq-item"><summary><span>Qual o horário de funcionamento?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>Os horários da semana estão nesta página. Em feriados, confirme pelo WhatsApp.</p></details><details class="faq-item"><summary><span>Fazem encomendas?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>Chame no WhatsApp com a data e o que você precisa. A casa confirma a disponibilidade.</p></details><details class="faq-item"><summary><span>Tem mesa para sentar?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>A casa tem atendimento no local. Chame no WhatsApp para confirmar o movimento e a disponibilidade.</p></details><details class="faq-item"><summary><span>Como chegar?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>O endereço e o mapa estão nesta página.</p></details></div>
+  </div>
+</section>
+<section class="gmx gmx-gallery" id="fotos" aria-labelledby="gmx-fotos-title"><div class="gmx-wrap"><div class="gmx-head"><p class="gmx-kicker">Google Maps · 4 fotos</p><h2 id="gmx-fotos-title">O lugar em imagens.</h2><p>Todas as fotos públicas que o perfil do Google Maps expõe para Padaria Tókio, incluindo imagens de avaliações quando existem.</p></div><div class="gmx-gallery-grid"><figure class="gmx-shot"><a href="assets/foto-1.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 1 em tamanho maior"><img src="assets/foto-1.jpg" alt="Padaria Tókio — Foto principal do perfil no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto principal do perfil no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-2.png" target="_blank" rel="noopener" aria-label="Abrir foto 2 em tamanho maior"><img src="assets/foto-2.png" alt="Padaria Tókio — Foto de Eliana Godoy no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de Eliana Godoy no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-3.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 3 em tamanho maior"><img src="assets/foto-3.jpg" alt="Padaria Tókio — Foto de luan felipe no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de luan felipe no Google Maps</figcaption></figure><figure class="gmx-shot"><a href="assets/foto-4.jpg" target="_blank" rel="noopener" aria-label="Abrir foto 4 em tamanho maior"><img src="assets/foto-4.jpg" alt="Padaria Tókio — Foto de Leonardo Marcelino. v.s. no Google Maps" loading="lazy" decoding="async"></a><figcaption>Foto de Leonardo Marcelino. v.s. no Google Maps</figcaption></figure></div><p class="gmx-source">Fotos públicas do perfil no Google Maps. Clique para abrir cada imagem.</p></div></section><section class="gmx gmx-data" id="ficha-google" aria-labelledby="gmx-data-title"><div class="gmx-wrap"><div class="gmx-head"><p class="gmx-kicker">Ficha pública · Google Maps</p><h2 id="gmx-data-title">Tudo o que o Google mostra sobre este lugar.</h2><p>Reunimos as informações públicas do perfil: contato, endereço, horários, categorias, comodidades, reputação, links e dados de localização. Campos vazios simplesmente não aparecem.</p></div><div class="gmx-data-grid"><article class="gmx-card gmx-card-wide"><h3>Localização completa</h3><p class="gmx-copy">Av. Jaime Cheque, 483, Parque Residencial Abilio Pedro, Limeira - São Paulo, 13483-140</p><ul class="gmx-tags"><li>Plus Code: CGMX+X6 Parque Res. Abilio Pedro, Limeira - SP</li><li>-22.565008, -47.451980</li></ul><div class="gmx-actions"><a class="gmx-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=-22.565008%2C-47.4519799" target="_blank" rel="noopener">Traçar rota</a><a class="gmx-link" href="https://www.google.com/maps/place/Padaria+T%C3%B3kio/data=!4m7!3m6!1s0x94c62aa90d19272b:0xb71a2478f8eaeefc!8m2!3d-22.565008!4d-47.4519799!16s%2Fg%2F1pty2dmtj!19sChIJKycZDakqxpQR_O7q-HgkGrc?authuser=0&amp;hl=pt-BR&amp;g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&amp;rclk=1" target="_blank" rel="noopener">Abrir no Google Maps</a></div></article><article class="gmx-card "><h3>Contato</h3><ul class="gmx-rows"><li><span>Telefone</span><a href="tel:+5519987412972">(19) 98741-2972</a></li><li><span>WhatsApp</span><a href="https://wa.me/5519987412972" target="_blank" rel="noopener">Conversar</a></li></ul></article><article class="gmx-card "><h3>Categorias no Google</h3><ul class="gmx-tags"><li>Padaria</li></ul></article><article class="gmx-card gmx-card-wide"><h3>Horários da semana</h3><ul class="gmx-hours"><li class=""><span>Segunda-feira</span><strong>04:50–20:30</strong></li><li class=""><span>Terça-feira</span><strong>04:50–20:30</strong></li><li class=""><span>Quarta-feira</span><strong>04:50–20:30</strong></li><li class=""><span>Quinta-feira</span><strong>04:50–20:30</strong></li><li class=""><span>Sexta-feira</span><strong>04:50–20:30</strong></li><li class="is-today"><span>Sábado · hoje</span><strong>04:50–20:30</strong></li><li class=""><span>Domingo</span><strong>04:50–20:30</strong></li></ul></article><article class="gmx-card gmx-card-wide"><h3>Reputação no Google</h3><div class="gmx-rating"><div><strong>4,5</strong><span class="gmx-stars" aria-hidden="true">★★★★★</span></div><p>375 avaliações públicas · média 4,5.</p></div><ul class="gmx-bars"><li><span class="gmx-bar-label">5 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:71%"></span></span><span class="gmx-bar-count">266</span></li><li><span class="gmx-bar-label">4 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:15%"></span></span><span class="gmx-bar-count">58</span></li><li><span class="gmx-bar-label">3 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:9%"></span></span><span class="gmx-bar-count">32</span></li><li><span class="gmx-bar-label">2 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:2%"></span></span><span class="gmx-bar-count">6</span></li><li><span class="gmx-bar-label">1 estrelas</span><span class="gmx-bar-track"><span class="gmx-bar-fill" style="width:3%"></span></span><span class="gmx-bar-count">13</span></li></ul><div class="gmx-actions"><a class="gmx-link" href="https://www.google.com/maps/place/Padaria+T%C3%B3kio/data=!4m7!3m6!1s0x94c62aa90d19272b:0xb71a2478f8eaeefc!8m2!3d-22.565008!4d-47.4519799!16s%2Fg%2F1pty2dmtj!19sChIJKycZDakqxpQR_O7q-HgkGrc?authuser=0&amp;hl=pt-BR&amp;g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&amp;rclk=1" target="_blank" rel="noopener">Ler todas no Google</a></div></article><article class="gmx-card gmx-card-wide"><h3>Comodidades, serviços e acessibilidade</h3><div class="gmx-about-group"><h4>Acessibilidade</h4><ul class="gmx-tags"><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li></ul></div></article></div><details class="gmx-technical"><summary>Dados técnicos do perfil público</summary><dl><dt>Plus Code</dt><dd>CGMX+X6 Parque Res. Abilio Pedro, Limeira - SP</dd><dt>Coordenadas</dt><dd>-22.565008, -47.451980</dd><dt>Place ID</dt><dd>ChIJKycZDakqxpQR_O7q-HgkGrc</dd><dt>CID</dt><dd>13193898160326110972</dd><dt>Data ID</dt><dd>0x94c62aa90d19272b:0xb71a2478f8eaeefc</dd><dt>Fuso horário</dt><dd>America/Sao_Paulo</dd><dt>Perfil do proprietário</dt><dd>Padaria Tókio (proprietário)</dd></dl></details><p class="gmx-source">Fonte: perfil público no Google Maps, consultado em 05/12/2026. Informações e fotos podem ser atualizadas pelo Google ou pelos proprietários.</p></div></section>
+<section class="cta">
+  <div class="wrap cta-grid">
+    <div><h2>Pão, café e uma boa conversa.</h2><p>Chame no WhatsApp para encomendas ou passe na casa. A equipe responde no horário de funcionamento.</p></div>
+    <a class="btn" href="https://wa.me/5519987412972" target="_blank" rel="noopener">Falar com a casa</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap footer-grid">
+    <div><strong>Padaria Tókio</strong>Padaria · Parque Residencial Abilio Pedro, Limeira</div>
+    <div>Av. Jaime Cheque, 483, Parque Residencial Abilio Pedro, Limeira - São Paulo, 13483-140</div>
+    <div>© 2026 · Dados públicos do Google Maps</div>
+  </div>
+</footer>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Padaria Tókio","description":"Padaria Tókio: Padaria. Parque Residencial Abilio Pedro, Limeira. nota 4,5 no Google. endereço, horários, fotos e contato","telephone":"(19) 98741-2972","address":{"@type":"PostalAddress","streetAddress":"Av. Jaime Cheque, 483","addressLocality":"Limeira","addressRegion":"São Paulo","postalCode":"13483-140","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":4.5,"reviewCount":375},"image":["assets/foto-1.jpg","assets/foto-2.png","assets/foto-3.jpg","assets/foto-4.jpg"],"geo":{"@type":"GeoCoordinates","latitude":-22.565008,"longitude":-47.4519799},"hasMap":"https://www.google.com/maps/place/Padaria+T%C3%B3kio/data=!4m7!3m6!1s0x94c62aa90d19272b:0xb71a2478f8eaeefc!8m2!3d-22.565008!4d-47.4519799!16s%2Fg%2F1pty2dmtj!19sChIJKycZDakqxpQR_O7q-HgkGrc?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1","sameAs":["https://www.google.com/maps/place/Padaria+T%C3%B3kio/data=!4m7!3m6!1s0x94c62aa90d19272b:0xb71a2478f8eaeefc!8m2!3d-22.565008!4d-47.4519799!16s%2Fg%2F1pty2dmtj!19sChIJKycZDakqxpQR_O7q-HgkGrc?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1"],"identifier":["ChIJKycZDakqxpQR_O7q-HgkGrc","13193898160326110972","0x94c62aa90d19272b:0xb71a2478f8eaeefc"],"knowsAbout":["Padaria"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Entrada com acessibilidade para pessoas em cadeira de rodas","value":true}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Monday","opens":"04:50","closes":"20:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Tuesday","opens":"04:50","closes":"20:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Wednesday","opens":"04:50","closes":"20:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Thursday","opens":"04:50","closes":"20:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Friday","opens":"04:50","closes":"20:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Saturday","opens":"04:50","closes":"20:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Sunday","opens":"04:50","closes":"20:30"}],"review":[{"@type":"Review","author":{"@type":"Person","name":"Eliana Godoy"},"reviewRating":{"@type":"Rating","ratingValue":5,"bestRating":5,"worstRating":1},"reviewBody":"Muito bem , comidas fariadas salgado doce e muito mais","datePublished":"2026-06-08T18:21:21.077483Z"},{"@type":"Review","author":{"@type":"Person","name":"luan felipe"},"reviewRating":{"@type":"Rating","ratingValue":5,"bestRating":5,"worstRating":1},"reviewBody":"Gosto muito de comprar os pães de queijo miniatura pois rendem e não são caros. Geralmente o atendimento é rápido. Gosto também de consumir os salgados deste local, bem servidos e recheados. Amo comprar as bolachas de nata. As atendentes são sempre atenciosas.","datePublished":"2023-09-12T03:12:30.436397Z"},{"@type":"Review","author":{"@type":"Person","name":"Leonardo Marcelino. v.s."},"reviewRating":{"@type":"Rating","ratingValue":5,"bestRating":5,"worstRating":1},"reviewBody":"eu gostei muito vende muita coisa eu coloquei assidentalment que não vende trufa na padaria Tokio mais agora sei que vende desculpa eu não sabia!!!! mais voltando a avaliação eu amei vende brigadeiro vende brigadeiro de copinho vende salgadinho, pão de frios trufa que eu agora sei que vende dei 5 estrelas mais queria colocar 10 eu coloquei 5 estrelas porque é o máximo foi essa mais uma avaliação minha!!!!!","datePublished":"2023-05-26T22:33:34.122934Z"},{"@type":"Review","author":{"@type":"Person","name":"David Meneghelli"},"reviewRating":{"@type":"Rating","ratingValue":3,"bestRating":5,"worstRating":1},"reviewBody":"Gosto muito dos produtos porém pecam em quase sempre não ter sonhos e bola de rum. Da última vez a moça colocou na embalagem um sonho sem recheio. As atendentes quase sempre não são atenciosas e atendem com má vontade. Pena,pq é uma padaria muito boa. Daqui da serra é a melhor. Poderiam melhorar.","datePublished":"2021-06-08T15:18:38.811078Z"},{"@type":"Review","author":{"@type":"Person","name":"Bruna Martins Tezzi Nunes"},"reviewRating":{"@type":"Rating","ratingValue":1,"bestRating":5,"worstRating":1},"reviewBody":"Arrumar horário no Google, cheguei na padaria às 20:38 abaixaram a porta e não deixaram entrar.","datePublished":"2025-12-09T23:41:14.540506Z"}]}</script>
+</body>
+</html>
